@@ -4,7 +4,7 @@
 
 {
     "name": "Cross Connect Client",
-    "version": "19.0.1.0.1",
+    "version": "20.0.1.0.0",
     "author": "Akretion, Odoo Community Association (OCA)",
     "summary": "Cross Connect Client allows to connect to a "
     "Cross Connect Server enabled odoo instance.",
@@ -12,7 +12,7 @@
     "depends": ["server_environment"],
     "website": "https://github.com/OCA/server-auth",
     "data": [
-        "security/ir_model_access.xml",
+        "security/ir.access.csv",
         "views/cross_connect_server_views.xml",
     ],
     "maintainers": ["paradoxxxzero"],
