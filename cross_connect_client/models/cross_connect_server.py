@@ -64,7 +64,7 @@ class CrossConnectServer(models.Model):
                 record.menu_id = self.env["ir.ui.menu"].create(
                     {
                         "name": record.name,
-                        "action": f"ir.actions.act_url,{action.id}",  # noqa
+                        "action": f"ir.actions.act_url,{action.id}",
                         "web_icon": icon,
                         "group_ids": [(6, 0, menu_groups.ids)],
                         "sequence": 100,
